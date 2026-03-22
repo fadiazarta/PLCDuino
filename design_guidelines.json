@@ -1,0 +1,220 @@
+{
+  "project_name": "PLCDuino",
+  "design_philosophy": {
+    "identity": "E1 Engineering",
+    "core_principles": [
+      "Functional Beauty: Every pixel serves a purpose. No decoration without function.",
+      "Industrial Precision: High contrast, strict alignment, dense information density.",
+      "Reliability First: The UI must feel stable and robust, like the hardware it controls.",
+      "Context-Aware: Tools appear when needed, hiding when not to preserve focus."
+    ],
+    "emotional_tone": "Technical, Precise, Calm, Professional",
+    "theme_strategy": "Light Industrial (Light Mode Default)"
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Barlow, sans-serif",
+      "body": "Inter, sans-serif",
+      "code": "JetBrains Mono, Fira Code, monospace"
+    },
+    "scale": {
+      "xs": "0.75rem",
+      "sm": "0.875rem",
+      "base": "1rem",
+      "lg": "1.125rem",
+      "xl": "1.25rem",
+      "2xl": "1.5rem",
+      "3xl": "1.875rem",
+      "4xl": "2.25rem"
+    },
+    "weights": {
+      "regular": "400",
+      "medium": "500",
+      "semibold": "600",
+      "bold": "700"
+    },
+    "usage_rules": [
+      "Use 'Barlow' with font-semibold for all panel headers and section titles.",
+      "Use 'Inter' for all UI labels, inputs, and standard text.",
+      "Use 'JetBrains Mono' for all PLC addresses (e.g., I:0.00), operands, and code previews.",
+      "Keep text size small (text-xs or text-sm) for editor panels to maximize screen real estate."
+    ]
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#16A34A",
+        "foreground": "#FFFFFF",
+        "hover": "#15803D"
+      },
+      "secondary": {
+        "DEFAULT": "#2563EB",
+        "foreground": "#FFFFFF",
+        "hover": "#1D4ED8"
+      },
+      "background": {
+        "app": "#F9FAFB",
+        "panel": "#FFFFFF",
+        "canvas": "#FFFFFF",
+        "modal": "#FFFFFF"
+      },
+      "foreground": {
+        "DEFAULT": "#111827",
+        "muted": "#6B7280"
+      },
+      "border": {
+        "DEFAULT": "#E5E7EB",
+        "input": "#D1D5DB",
+        "active": "#3B82F6"
+      },
+      "state": {
+        "success": "#22C55E",
+        "warning": "#F59E0B",
+        "error": "#EF4444",
+        "info": "#3B82F6",
+        "active_power": "#00CC00"
+      },
+      "ladder": {
+        "rail": "#000000",
+        "rung": "#000000",
+        "grid": "#E5E7EB",
+        "highlight": "#86EFAC"
+      }
+    },
+    "contrast_rules": [
+      "Ensure text on 'active_power' green backgrounds is Dark Gray (#111827) or White (#FFFFFF) depending on brightness.",
+      "Ladder logic lines must be high contrast (Black) against the White canvas."
+    ]
+  },
+  "layout": {
+    "spacing_system": {
+      "base": "0.25rem",
+      "compact_p": "p-2",
+      "standard_p": "p-4",
+      "luxury_p": "p-8",
+      "section_gap": "gap-4"
+    },
+    "grid_system": {
+      "editor_layout": "grid grid-cols-[250px_1fr_300px] h-screen overflow-hidden",
+      "dashboard_grid": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+    },
+    "z_index": {
+      "canvas": 0,
+      "overlays": 10,
+      "panels": 20,
+      "modals": 50,
+      "tooltips": 100
+    }
+  },
+  "components": {
+    "buttons": {
+      "style": "sharp-corners",
+      "default": "bg-white border border-input hover:bg-accent hover:text-accent-foreground h-8 px-3 text-xs font-medium",
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 h-8 px-3 text-xs font-medium shadow-sm",
+      "ghost": "hover:bg-accent hover:text-accent-foreground h-8 w-8 p-0"
+    },
+    "cards": {
+      "style": "flat-border",
+      "base": "bg-card text-card-foreground border shadow-sm rounded-none"
+    },
+    "inputs": {
+      "style": "compact",
+      "base": "flex h-8 w-full rounded-md border border-input bg-background px-3 py-1 text-xs shadow-sm transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50"
+    },
+    "ladder_editor": {
+      "rail_width": 4,
+      "rung_spacing": 60,
+      "contact_width": 40,
+      "coil_width": 40,
+      "interaction": "Drag and drop from toolbox or click-to-place."
+    }
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "sm": "0 1px 2px 0 rgb(0 0 0 / 0.05)",
+      "md": "0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)",
+      "panel": "0 0 15px rgba(0,0,0,0.05)"
+    },
+    "borders": {
+      "default": "1px solid #E5E7EB",
+      "active": "1px solid #3B82F6"
+    },
+    "radius": {
+      "none": "0px",
+      "sm": "0.125rem",
+      "md": "0.375rem"
+    }
+  },
+  "image_urls": {
+    "dashboard_bg": {
+      "url": "https://images.unsplash.com/photo-1720036236694-d0a231c52563?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwzfHxpbmR1c3RyaWFsJTIwYXV0b21hdGlvbiUyMGZhY3RvcnklMjBjbGVhbiUyMHdoaXRlfGVufDB8fHx8MTc3MzkwODk3Nnww&ixlib=rb-4.1.0&q=85",
+      "description": "Clean white industrial factory background for dashboard welcome area"
+    },
+    "new_project_card": {
+      "url": "https://images.unsplash.com/photo-1559819615-9e8ae012d723?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHwxfHxhcmR1aW5vJTIwbWljcm9jb250cm9sbGVyJTIwYm9hcmQlMjBjbG9zZSUyMHVwfGVufDB8fHx8MTc3MzkwODk3N3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Arduino board close up for 'New Project' visual"
+    },
+    "empty_state_schematic": {
+      "url": "https://images.unsplash.com/photo-1769149068959-b11392164add?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwyfHx0ZWNobmljYWwlMjBlbmdpbmVlcmluZyUyMHNjaGVtYXRpYyUyMGRyYXdpbmclMjBibHVlcHJpbnR8ZW58MHx8fHwxNzczOTA4OTc4fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Technical schematic drawing for empty states or loading screens"
+    }
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "Stroke width 1.5px or 2px, size 16px or 18px for UI, 24px for main actions.",
+    "usage": {
+      "run": "Play",
+      "stop": "Square",
+      "pause": "Pause",
+      "contact_no": "ToggleLeft",
+      "contact_nc": "ToggleRight",
+      "coil": "Circle",
+      "settings": "Settings",
+      "project": "FolderOpen",
+      "save": "Save"
+    }
+  },
+  "motion": {
+    "transitions": {
+      "default": "all 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      "fast": "all 0.1s ease-out",
+      "ladder_element": "transform 0.1s ease-in-out, opacity 0.1s ease"
+    },
+    "animations": {
+      "fade_in": "fadeIn 0.3s ease-out",
+      "slide_in_right": "slideInRight 0.3s cubic-bezier(0.16, 1, 0.3, 1)"
+    }
+  },
+  "accessibility": {
+    "focus_visible": "ring-2 ring-offset-2 ring-primary",
+    "aria_labels": "All interactive elements must have aria-label or visible label.",
+    "keyboard_nav": "Full keyboard support for ladder navigation (Arrow keys to move selection, Enter to edit)."
+  },
+  "instructions_to_main_agent": [
+    "1. LAYOUT: Implement a 'Holy Grail' layout for the Editor: Left Sidebar (Fixed 250px), Right Sidebar (Fixed 300px), Bottom Panel (Fixed 200px or Collapsible), Center (Fluid).",
+    "2. CANVAS: Use an SVG or HTML5 Canvas for the Ladder Editor. It must support zooming and panning. Do NOT use standard DOM flow for the ladder rungs; they need absolute/grid positioning.",
+    "3. STATE: Use 'zustand' or React Context for managing the global Project State (rungs, variables, settings).",
+    "4. PERSISTENCE: Implement 'localStorage' auto-save immediately. Load project from localStorage on boot.",
+    "5. COMPONENTS: Use Shadcn UI for the shell (Sidebar, Dialogs, Dropdowns, Tabs). Customize them to be 'Dense' (reduce padding/margins) to fit the 'Desktop App' feel.",
+    "6. SIMULATION: The simulation logic should run in a web worker or separate hook to avoid freezing the UI.",
+    "7. DATA-TESTID: Add data-testid to all buttons, inputs, and ladder cells (e.g., 'rung-0-cell-2', 'btn-run-sim').",
+    "8. THEME: Force Light Mode. Do not implement Dark Mode unless explicitly requested later. Industrial software is traditionally light.",
+    "9. FONTS: Import 'Barlow' and 'JetBrains Mono' via Google Fonts in index.html or CSS."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "You tend to converge toward generic, 'on distribution' outputs. Avoid this.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "You MUST NOT apply universal transition. Eg: 'transition: all'. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms.",
+    "You MUST NOT center align the app container, ie do not add '.App { text-align: center; }' in the css file. This disrupts the human natural reading flow of text.",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style.",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Component Reuse: Prioritize using pre-existing components from src/components/ui when applicable.",
+    "Export Conventions: Components MUST use named exports (export const ComponentName = ...). Pages MUST use default exports.",
+    "Toasts: Use 'sonner' for toasts.",
+    "Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN."
+  ]
+}
